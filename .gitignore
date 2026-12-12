@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Secrets and local config -- never commit these
+.env
+.env.*
+auth.json
+config.toml
+*.db
+*.sqlite
+*.sqlite3
+codex-login-stash.json
+
+# Logs, backups, local test copies
+*.log
+*.orig
+*.before-*
+stderr*.txt
+stdout*.txt
